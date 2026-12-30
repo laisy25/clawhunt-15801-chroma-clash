@@ -1,0 +1,14 @@
+﻿Date: 2026-12-30 (Asia/Shanghai)
+Command: git clone --depth 1 https://github.com/laisy25/clawhunt-15801-chroma-clash.git clean-check
+Commit: 5d50aa75f7b554d5b9b244d8ade555a40f067761
+Cloning into 'clean-check'...
+Clean-clone test exit code: 0
+--- tools/run_tests.ps1 tail ---
+
+[full bot match / determinism / state digest]
+  FULL_MATCH steps=9180 winner=LIME total=[234,292,327,306] hash=14376927414129205551
+
+[edge cases / invalid hooks / reset]
+
+RESULT: 234 checks, 0 failed, 13 total groups
+STATUS: PASS
