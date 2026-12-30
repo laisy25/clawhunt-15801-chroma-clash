@@ -1,0 +1,20 @@
+# local build artifacts
+bin/*.o
+bin/*.obj
+bin/*.pdb
+bin/debug*
+*.log
+# local editor / engine artifacts (after award)
+starter/Binaries/
+starter/Intermediate/
+starter/Saved/
+starter/DerivedDataCache/
+reference/Binaries/
+reference/Intermediate/
+reference/Saved/
+reference/DerivedDataCache/
+**/*.uasset
+**/*.umap
+**/*.upackage
+**/*.sln
+**/.vs/

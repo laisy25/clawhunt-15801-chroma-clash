@@ -1,0 +1,32 @@
+﻿CHROMA CLASH native rule tests (C++17, 60 Hz integer simulation)
+
+[geometry / title / initial state]
+
+[countdown / spawn paint / restart]
+
+[movement / diagonal / walls / bounds]
+
+[dash / cooldown / facing fallback]
+
+[painting / steal / stun / wall exclusion]
+
+[bomb / flight / stun / shield / clamp]
+
+[hazard warning / blast erase / stun / shield]
+
+[power-up schedule / pickup / effects]
+
+[stun timer / movement lock]
+
+[AI seats / human seats / clamp]
+
+[three-round flow / scores / last-round tie-break]
+
+[full bot match / determinism / state digest]
+  FULL_MATCH steps=9180 winner=LIME total=[234,292,327,306] hash=14376927414129205551
+
+[edge cases / invalid hooks / reset]
+
+RESULT: 234 checks, 0 failed, 13 total groups
+STATUS: PASS
+Process exit code: 0

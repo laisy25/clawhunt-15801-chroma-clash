@@ -1,0 +1,11 @@
+﻿Date: 2026-12-30 (Asia/Shanghai)
+OS: Microsoft Windows NT 10.0.26300.0
+PowerShell: 5.1.26100.10248
+Compiler: g++.exe (x86_64-posix-seh-rev0, Built by MinGW-W64 project) 8.1.0
+Architecture: AMD64
+Cores: 32
+MemoryGB: 31.3
+UnrealEditor.exe in PATH: False
+UnrealEditor.exe common install: False
+Epic Games Launcher known dirs: False / False
+UE build availability for bid: NOT AVAILABLE on this host
